@@ -259,6 +259,10 @@ h1 {
   width: 440px;
 }
 
+.footer-nav a:hover {
+  color: var(--blue);
+}
+
 .footer-nav li {
   width: 50%;
   margin-bottom: 40px;
