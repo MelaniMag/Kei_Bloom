@@ -152,6 +152,10 @@ body {
   text-decoration: none;
 }
 
+.popup-links a:hover {
+  color: var(--sakura);
+}
+
 /* ---------- Main ---------- */
 /* The sakura wallpaper is one image exported from Figma */
 .page-main {

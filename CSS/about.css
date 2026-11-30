@@ -173,6 +173,10 @@ p {
   color: var(--text-color);
 }
 
+.popup-links a:hover {
+  color: var(--sakura);
+}
+
 
 /* ---------- Main area ---------- */
 .wallpaper {

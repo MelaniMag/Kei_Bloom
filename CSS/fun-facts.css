@@ -146,6 +146,10 @@ body {
   text-decoration: none;
 }
 
+.popup-links a:hover {
+  color: var(--sakura);
+}
+
 /* ---------- Main ---------- */
 .page-main {
   position: relative;

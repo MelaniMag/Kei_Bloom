@@ -181,6 +181,10 @@ ul {
   color: var(--text-color);
 }
 
+.popup-links a:hover {
+  color: var(--sakura);
+}
+
 /* ---------- Page body ---------- */
 /* The flower wallpaper is one PNG. It sits behind everything in the main area.
    The 66px moves it down to match the Figma design. */
