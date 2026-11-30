@@ -1,0 +1,286 @@
+/* ---------- Colors (from the Figma design) ---------- */
+:root {
+  --background: #ae9dc1;   /* page background */
+  --bar-purple: #6c597a;    /* header and footer */
+  --card-background: #9880a9;  /* citations box */
+  --text-color: #efe4fa;     /* light lavender text */
+  --blue: #c4d1e7;
+  --white: #ffffff;
+  --sakura: #dab1cf;
+}
+
+/* ---------- Basics ---------- */
+body {
+  zoom: 0.8;  
+  margin: 0;
+  background-color: var(--background);
+  color: var(--text-color);
+  font-family: "Grandstander", sans-serif;
+  font-size: 24px;
+  letter-spacing: 1.2px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+img {
+  display: block;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  /* "position: relative" lets the shadow show on top of the page below */
+  position: relative;
+  background-color: var(--bar-purple);
+  box-shadow: -4px 11px 5px rgba(0, 0, 0, 0.25);
+}
+
+.site-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 150px;
+  padding: 0 65px 0 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Fredoka One", sans-serif;
+  font-size: 64px;
+  color: var(--text-color);
+}
+
+.logo-flower {
+  width: 104px;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.nav-list a,
+.more-button {
+  font-family: "Fredoka One", sans-serif;
+  font-size: 32px;
+  color: var(--white);
+}
+
+.nav-list a:hover {
+    color: var(--sakura);
+}
+
+.more-button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* The More button looks like the other nav links */
+.more-button {
+  padding: 0;
+  border: none;
+  background: none;
+  font-family: "Fredoka One", sans-serif;
+  font-size: 32px;
+  color: var(--white);
+  cursor: pointer;
+}
+
+.more-button:hover {
+  color: #DAB1CF;
+}
+
+/* ---------- More popup ---------- */
+.more-popup {
+  width: 450px;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+  top: 0;
+  right: 0;
+  left: auto;
+  background-color: var(--bar-purple);
+}
+
+/* Only applies while the popup is open */
+.more-popup:popover-open {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.more-popup::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.close-button {
+  align-self: flex-end;
+  margin-top: 44px;
+  margin-right: 10px;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.close-image {
+  width: 95px;
+  height: 93px;
+}
+
+.popup-links {
+  margin-top: 58px;
+}
+
+.popup-link {
+  font-family: "Fredoka One", sans-serif;
+  font-size: 40px;
+  color: var(--text-color);
+}
+
+.popup-links a:hover {
+  color: var(--sakura);
+}
+
+/* ---------- Page content ---------- */
+.page-content {
+  background-image: url("../images/the-wallpaper.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  display: flex;
+  justify-content: center;
+  padding-top: 100px;
+}
+
+/* Flower columns on each side */
+.flowers {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 15%;
+}
+
+.flower-large {
+  width: 180px;
+}
+
+.flower-medium {
+  width: 150px;
+}
+
+.flower-small {
+  width: 130px;
+}
+
+/* ---------- Work Cited article ---------- */
+.work-cited {
+  width: 70%;
+  max-width: 1127px;
+  margin-bottom: 200px;
+}
+
+.page-title {
+  margin: 0;
+  text-align: center;
+  font-family: "Fredoka One", sans-serif;
+  font-size: 64px;
+  font-weight: normal;
+  color: var(--text-color);
+}
+
+.divider {
+  margin: 20px 0 50px 0;
+  text-align: center;
+  font-size: 32px;
+  letter-spacing: 1.6px;
+}
+
+/* The purple box that holds the citations */
+.citations-box {
+  box-sizing: border-box;
+  min-height: 870px;
+  padding: 70px 75px;
+  background-color: var(--card-background);
+  border-radius: 50px;
+}
+
+/* Each citation gets a flower bullet */
+.citation-list li {
+  list-style-type: "✿ ";
+  margin-bottom: 24px;
+  /* Lets long web addresses wrap instead of running off the box */
+  overflow-wrap: break-word;
+}
+
+.citation-list a {
+  color: inherit;
+}
+
+.citation-list a:hover {
+  text-decoration: underline;
+}
+
+/* Browsers make <cite> italic by default. The design is not italic. */
+cite {
+  font-style: normal;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background-color: var(--bar-purple);
+  padding: 75px 60px 40px 75px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer-logo {
+  width: 297px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 58px;
+  width: 360px;
+}
+
+.footer-links a:hover {
+  color: var(--blue);
+}
+
+.footer-links li {
+  width: 50%;
+  text-align: center;
+}
+
+.footer-links a {
+  color: var(--white);
+}
+
+
+.footer-note {
+  margin: 60px 0 0 0;
+  text-align: center;
+}
