@@ -17,7 +17,7 @@ body {
   color: var(--text-color);
   font-family: "Grandstander", sans-serif;
   font-size: 24px;
-  letter-spacing: 1.2px;
+  /* letter-spacing: 1.2px; */
 }
 
 a {
@@ -40,7 +40,7 @@ img {
   /* "position: relative" lets the shadow show on top of the page below */
   position: relative;
   background-color: var(--bar-purple);
-  box-shadow: -4px 11px 5px rgba(0, 0, 0, 0.25);
+  /* box-shadow: -4px 11px 5px rgba(0, 0, 0, 0.25); */
 }
 
 .site-nav {
@@ -48,7 +48,7 @@ img {
   justify-content: space-between;
   align-items: center;
   height: 150px;
-  padding: 0 65px 0 40px;
+  padding: 0 40px;
 }
 
 .logo {
@@ -67,7 +67,7 @@ img {
 .nav-list {
   display: flex;
   align-items: center;
-  gap: 60px;
+  gap: 50px;
 }
 
 .nav-list a,
@@ -220,6 +220,7 @@ img {
   padding: 70px 75px;
   background-color: var(--card-background);
   border-radius: 50px;
+  letter-spacing: 1.2px;
 }
 
 /* Each citation gets a flower bullet */

@@ -70,7 +70,7 @@ ul {
   height: 150px;
   padding: 0 40px;
   background-color: var(--bar-purple);
-  box-shadow: -4px 11px 5px rgba(0, 0, 0, 0.25);
+  /* box-shadow: -4px 11px 5px rgba(0, 0, 0, 0.25); */
 
   /* Keeps the header at the top while scrolling */
   position: sticky;
@@ -87,14 +87,14 @@ ul {
   color: var(--text-color);
 }
 
-.logo-flower {
-  height: 100px;
-}
+/* .logo-flower {
+  height: 104px;
+} */
 
 .nav-list {
   display: flex;
-  align-items: center;
-  gap: 60px;
+  /* align-items: center; */
+  gap: 50px;
 }
 
 .nav-list a,

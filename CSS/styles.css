@@ -51,7 +51,7 @@ img {
   height: 150px;
   padding: 0 40px;
   background-color: var(--bar-purple);
-  box-shadow: -4px 11px 5px rgba(0, 0, 0, 0.25);
+  /* box-shadow: -4px 11px 5px rgba(0, 0, 0, 0.25); */
 }
 
 .logo {
