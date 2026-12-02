@@ -18,11 +18,18 @@ body {
   font-family: "Grandstander", sans-serif;
   font-size: 24px;
   /* letter-spacing: 1.2px; */
+
+  cursor: url("../images/pink-cursor.png"), auto;
 }
 
 a {
   color: inherit;
   text-decoration: none;
+}
+
+a, 
+button {
+  cursor: url("../images/pink-pointer.png"), pointer;
 }
 
 ul {
@@ -85,7 +92,6 @@ img {
   background: none;
   border: none;
   padding: 0;
-  cursor: pointer;
 }
 
 /* The More button looks like the other nav links */
@@ -96,7 +102,6 @@ img {
   font-family: "Fredoka One", sans-serif;
   font-size: 32px;
   color: var(--white);
-  cursor: pointer;
 }
 
 .more-button:hover {
@@ -134,7 +139,6 @@ img {
   padding: 0;
   border: none;
   background: none;
-  cursor: pointer;
 }
 
 .close-image {

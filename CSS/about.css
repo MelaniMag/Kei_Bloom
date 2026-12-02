@@ -23,11 +23,18 @@ body {
   font-size: 24px;
   /* letter-spacing: 1.2px; */
   color: var(--text-color);
+
+  cursor: url("../images/pink-cursor.png"), auto;
 }
 
 a {
   color: var(--white);
   text-decoration: none;
+}
+
+a, 
+button {
+  cursor: url("../images/pink-pointer.png"), pointer;
 }
 
 ul {
@@ -102,7 +109,6 @@ p {
   padding: 0;
   border: none;
   background: none;
-  cursor: pointer;
 }
 
 .main-nav a:hover {
@@ -117,7 +123,6 @@ p {
   font-family: "Fredoka One", sans-serif;
   font-size: 32px;
   color: var(--white);
-  cursor: pointer;
 }
 
 .more-button:hover {
@@ -155,7 +160,6 @@ p {
   padding: 0;
   border: none;
   background: none;
-  cursor: pointer;
 }
 
 .close-image {
@@ -260,6 +264,7 @@ p {
   /* margin-top: 100px; */
   padding: 70px 100px 40px 100px;
   background-color: var(--bar-purple);
+
 }
 
 .footer-logo {

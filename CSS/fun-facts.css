@@ -34,6 +34,11 @@ a {
   text-decoration: none;
 }
 
+a, 
+button {
+  cursor: url("../images/pink-pointer.png"), pointer;
+}
+
 img {
   display: block;
 }
@@ -52,6 +57,8 @@ body {
   color: var(--text-color);
   font-family: "Grandstander", sans-serif;
   font-size: 24px;
+
+  cursor: url("../images/pink-cursor.png"), auto;
 }
 
 /* ---------- Header ---------- */
@@ -102,7 +109,6 @@ body {
   font-family: "Fredoka One", sans-serif;
   font-size: 32px;
   text-decoration: none;
-  cursor: pointer;
 }
 
 /* Hover color  */
@@ -119,7 +125,6 @@ body {
   font-family: "Fredoka One", sans-serif;
   font-size: 32px;
   color: var(--white);
-  cursor: pointer;
 }
 
 .more-button:hover {
@@ -157,7 +162,6 @@ body {
   padding: 0;
   border: none;
   background: none;
-  cursor: pointer;
 }
 
 .close-image {

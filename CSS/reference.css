@@ -15,6 +15,8 @@ body {
   font-family: "Grandstander", sans-serif;
   font-size: 24px;
   letter-spacing: 1.2px;
+
+  cursor: url("../images/pink-cursor.png"), auto;
 }
 
 ::selection {
@@ -40,6 +42,11 @@ h2 {
 a {
   color: var(--white);
   text-decoration: none;
+}
+
+a, 
+button {
+  cursor: url("../images/pink-pointer.png"), pointer;
 }
 
 img {
@@ -107,7 +114,6 @@ ul {
   font-size: 32px;
   letter-spacing: 0;
   color: var(--white);
-  cursor: pointer;
 }
 
 /* Hover color  */
@@ -124,7 +130,6 @@ ul {
   font-family: "Fredoka One", sans-serif;
   font-size: 32px;
   color: var(--white);
-  cursor: pointer;
 }
 
 .more-button:hover {
@@ -162,7 +167,6 @@ ul {
   padding: 0;
   border: none;
   background: none;
-  cursor: pointer;
 }
 
 .close-image {

@@ -22,6 +22,8 @@ body {
   background-color: var(--backgroud);
   color: var(--text-color);
   font-family: "Grandstander", sans-serif;
+
+  cursor: url("../images/pink-cursor.png"), auto;
 }
 
 h1,
@@ -37,6 +39,11 @@ ul {
 
 a {
   text-decoration: none;
+}
+
+a, 
+button {
+  cursor: url("../images/pink-pointer.png"), pointer;
 }
 
 img {
@@ -93,7 +100,6 @@ img {
   font-family: "Fredoka One", sans-serif;
   font-size: 32px;
   color: var(--white);
-  cursor: pointer;
 }
 
 .more-button:hover {
@@ -131,7 +137,6 @@ img {
   padding: 0;
   border: none;
   background: none;
-  cursor: pointer;
 }
 
 .close-image {
