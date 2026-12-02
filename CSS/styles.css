@@ -172,9 +172,33 @@ img {
   align-items: center;
 }
 
+/* The hero box holds both pictures. position: relative lets the sketch sit on top of the render. */
+.hero {
+  position: relative;
+  width: 740px;
+  height: 740px;
+}
+
 .hero-image {
   width: 740px;
   height: 740px;
+}
+
+/* The sketch starts invisible (opacity 0) and sits exactly on top of the render */
+.hero-sketch {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 740px;
+  height: 740px;
+  opacity: 0;
+  transform: scaleX(-1);
+  transition: opacity 1s;
+}
+
+/* When the mouse is over the hero box, the sketch fades in */
+.hero:hover .hero-sketch {
+  opacity: 0.6;
 }
 
 /* ---------- Info card ---------- */
@@ -217,15 +241,21 @@ h1 {
   margin-top: 127px;
 }
 
-.details p {
+.details a {
   font-family: "Fredoka One", sans-serif;
   font-size: 48px;
   line-height: 1;
+  color: var(--text-color);
+}
+
+.details a:hover {
+  color: var(--sakura);
 }
 
 .description {
-  width: 952px;
-  margin-top: 184px;
+  width: 800px;
+  margin-top: 150px;
+  margin-bottom: 80px;
   font-size: 32px;
   letter-spacing: 1.6px;
   line-height: 1;
