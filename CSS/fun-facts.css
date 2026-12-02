@@ -14,6 +14,36 @@
   color: var(--bar-purple);               /* Text color */
 }
 
+h1,
+h2 {
+  font-family: "Fredoka One", sans-serif;
+  font-weight: normal;
+  margin: 0;
+}
+
+h1 {
+  font-size: 64px;
+}
+
+h2 {
+  font-size: 48px;
+}
+
+a {
+  color: var(--white);
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
 /* ---------- Page ---------- */
 body {
   zoom: 0.8;
@@ -250,48 +280,43 @@ body {
 
 /* ---------- Footer ---------- */
 .site-footer {
-  padding: 75px 44px 35px 75px;
-  background: var(--bar-purple);
-}
-
-.footer-top {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
+  /* margin-top: 100px; */
+  padding: 70px 100px 40px 100px;
+  background-color: var(--bar-purple);
 }
 
 .footer-logo {
   width: 297px;
 }
 
-/* Two columns: each item is half the width of the list */
-.footer-links {
+.footer-list {
   display: flex;
   flex-wrap: wrap;
-  width: 360px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
+  width: 400px;
+  gap: 50px 40px;
 }
 
-.footer-item {
+.footer-list li {
   width: 180px;
-  margin-bottom: 60px;
 }
 
-.footer-link {
-  color: var(--white);
+.footer-list a {
+  font-size: 24px;
   letter-spacing: 1.2px;
-  text-decoration: none;
 }
 
-.footer-credit {
-  margin: 60px 0 0 0;
-  color: var(--text-color);
-  letter-spacing: 1.2px;
-  text-align: center;
-}
-
-.footer-item a:hover {
+.footer-list a:hover {
   color: var(--blue);
+}
+
+.credit {
+  width: 100%;
+  margin: 60px 0 0 0;
+  text-align: center;
+  font-size: 24px;
+  letter-spacing: 1.2px;
 }
